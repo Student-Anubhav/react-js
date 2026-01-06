@@ -1,2 +1,5 @@
 # React Learning
-This is my React journey.
+function App() {
+  return <h1>Hello React</h1>
+}
+
